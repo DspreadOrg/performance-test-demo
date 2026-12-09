@@ -31,7 +31,7 @@ android {
         applicationId "com.dspread.test"
         minSdk 24
         targetSdk 34
-        versionCode 100
+        versionCode 101
         versionName "8.7.1"
 
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
